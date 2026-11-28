@@ -52,7 +52,7 @@
                 "open_issues": 283,
                 "owner": "microsoft",
                 "repo": "sql-server-samples",
-                "stars": 11319,
+                "stars": 11320,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:43:12.098Z"
@@ -85,7 +85,7 @@
                     "open_issues": 21,
                     "owner": "NUKnightLab",
                     "repo": "sql-mysteries",
-                    "stars": 2258,
+                    "stars": 2259,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:43:12.098Z"
@@ -198,11 +198,11 @@
                 "id": 155790228,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:40:13Z",
-                "open_issues": 288,
+                "last_commit": "2026-11-28T17:53:53Z",
+                "open_issues": 284,
                 "owner": "sqlfluff",
                 "repo": "sqlfluff",
-                "stars": 10038,
+                "stars": 10037,
                 "topics": [
                   "hacktoberfest",
                   "pypi",
@@ -383,11 +383,11 @@
                 "id": 589349,
                 "language": "C#",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T14:12:51Z",
-                "open_issues": 217,
+                "last_commit": "2026-11-28T20:22:19Z",
+                "open_issues": 218,
                 "owner": "fluentmigrator",
                 "repo": "fluentmigrator",
-                "stars": 3518,
+                "stars": 3519,
                 "topics": [
                   "database",
                   "database-schema",
@@ -481,10 +481,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-24T17:25:22Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "ErikEJ",
                 "repo": "EFCorePowerTools",
-                "stars": 2518,
+                "stars": 2516,
                 "topics": [
                   "dbcontext",
                   "dotnet",
@@ -831,7 +831,7 @@
                 "id": 84195415,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-22T13:34:43Z",
+                "last_commit": "2026-11-28T10:12:27Z",
                 "open_issues": 15,
                 "owner": "albertodonato",
                 "repo": "query-exporter",
@@ -1402,7 +1402,7 @@
                 "open_issues": 5,
                 "owner": "microsoft",
                 "repo": "homebrew-mssql-release",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:43:12.098Z"
@@ -1954,26 +1954,26 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Find what's slowing your database down: a free desktop app, CLI and MCP server for SQL Server, PostgreSQL, YugabyteDB, TimescaleDB, MySQL, MariaDB and SQLite performance (slow queries, execution plans, indexes, blocking, deadlocks).",
+                "description": "Database root-cause diagnostics, 24/7 fleet collector, CLI & 27-tool MCP server for SQL Server, PostgreSQL, TimescaleDB, YugabyteDB, MySQL, MariaDB, ClickHouse & SQLite.",
                 "homepage": "https://culpritsql.com",
                 "id": 1414100535,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:08:32Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-28T18:32:25Z",
+                "open_issues": 2,
                 "owner": "culpritsql",
                 "repo": "culprit-sql-studio",
                 "stars": 30,
                 "topics": [
+                  "clickhouse",
                   "database-performance",
                   "dba",
                   "deadlock",
                   "execution-plan",
                   "mariadb",
                   "mcp",
+                  "mcp-server",
                   "mysql",
-                  "performance",
-                  "performance-tuning",
                   "pg-stat-statements",
                   "postgresql",
                   "query-optimization",
@@ -1981,7 +1981,10 @@
                   "rust",
                   "slow-queries",
                   "sql-server",
-                  "tauri"
+                  "sqlite",
+                  "tauri",
+                  "timescaledb",
+                  "yugabytedb"
                 ]
               },
               "first_seen": "2026-10-15T18:42:32.730Z"
@@ -2745,7 +2748,7 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-27T17:28:19Z",
-                "open_issues": 429,
+                "open_issues": 431,
                 "owner": "influxdata",
                 "repo": "telegraf",
                 "stars": 17924,
@@ -2786,7 +2789,7 @@
                 "open_issues": 283,
                 "owner": "microsoft",
                 "repo": "sql-server-samples",
-                "stars": 11319,
+                "stars": 11320,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:43:12.098Z"
@@ -3010,7 +3013,7 @@
             "open_issues": 52,
             "owner": "dataplat",
             "repo": "dbatools",
-            "stars": 2863,
+            "stars": 2864,
             "topics": [
               "backup",
               "best-practices",
@@ -3256,7 +3259,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:00:11.330Z",
+    "last_updated": "2026-11-28T21:54:43.284Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful links, scripts, tools and best practice for Microsoft SQL Server Database",
